@@ -1,26 +1,19 @@
+
 #include<stdio.h>
 #include<string.h>
+
 int main () {
-    char str[9]; // isme char array aata hai yeh koi data type nhi hai
-    printf("enter string");
-    scanf("%s", str);
-    int count = 0 ;
-    for (int i = 0; i<strlen(str); i++) 
-    {
-        if (str[i] == 'a'
     
-            || str[i] ==  'e'
-            || str[i] == 'i'
-            || str[i] == 'o'
-            || str[i] == 'u' )
-            {
-            count++ ;
+    int size,i ;
+    int count = 0 ;
+    char a [199] = {"education "};
+    size = strlen(a);
+    printf("length of the word is = %d",size);
+    for(i=0;i<=size;i++){
+        printf("%c",a[i]);
+        if(a[i] == 'a'|| a[i] == 'e' ||a[i] == 'i' ||a[i] == 'o' ||a[i] == 'u'){
+        count++;
         }
-        
-             
-                  {
-        }
-        printf("the number of vowels in the string is %d \n", count);
-        printf("the number of total vowels%d\n", count );
+        printf("%d",count);
     }
 }
